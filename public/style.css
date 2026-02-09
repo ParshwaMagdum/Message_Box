@@ -2,13 +2,32 @@ body {
     padding: 20px;
 }
 
+
+.chat-container {
+    display: flex;          
+    gap: 20px;
+    flex-wrap: wrap;        
+}
+
+/* Individual chat card */
 .chat {
     background-color: pink;
     border-radius: 15px;
-    display: inline-block;
+    padding: 15px;
+    width: 250px;
 }
 
+/* Message box */
 .msg {
-   
     background-color: aquamarine;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* Below-message row */
+.meta {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+    font-size: 14px;
 }
